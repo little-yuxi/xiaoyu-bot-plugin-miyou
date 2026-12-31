@@ -1,0 +1,46 @@
+{
+  "name": "xiaoyu-bot-plugin-miyou",
+  "version": "0.4.0",
+  "description": "米游小管家：米游社扫码绑定 / 每日签到与自动签到 / 体力查询与溢出提醒 / 角色名片、深渊、终局战绩、角色面板与抽卡记录；游戏活动、卡池与深渊日历；游戏图鉴（武器、圣遗物、料理、怪物、光锥、遗器、星布谷地六类）；角色攻略卡。",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/little-yuxi/xiaoyu-bot-plugin-miyou",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/little-yuxi/xiaoyu-bot-plugin-miyou.git"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./plugin.json": "./plugin.json",
+    "./lib/*": "./lib/*"
+  },
+  "files": [
+    "index.mjs",
+    "lib",
+    "plugin.json",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE-AGPL-3.0.txt",
+    "assets/calendar",
+    "assets/gallery"
+  ],
+  "dependencies": {
+    "xiaoyu-bot-plugin-sdk": "^0.1.1"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "keywords": [
+    "xiaoyu-bot",
+    "plugin",
+    "miyoushe",
+    "genshin",
+    "starrail",
+    "zzz",
+    "xiaoyu-bot-plugin"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "fetch-assets": "node scripts/fetch-assets.mjs"
+  }
+}
