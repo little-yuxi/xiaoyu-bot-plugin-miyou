@@ -5,15 +5,18 @@ import calendar from './lib/calendar.mjs'
 import catalog from './lib/catalog.mjs'
 import guide from './lib/guide.mjs'
 import gallery from './lib/gallery.mjs'
+import { setupGameSwitches, createGatedContext } from './lib/games.mjs'
 
 const MEMBERS = [miyoushe, calendar, catalog, guide, gallery]
 let stopFns = []
 
 export default {
   async setup (ctx) {
+    await setupGameSwitches(ctx)
+    const memberCtx = createGatedContext(ctx)
     const stops = []
     for (const member of MEMBERS) {
-      const stop = await member.setup(ctx)
+      const stop = await member.setup(memberCtx)
       if (typeof stop === 'function') stops.push(stop)
     }
     stopFns = stops

@@ -9,6 +9,7 @@
 - **游戏图鉴**：原神武器 / 圣遗物 / 料理 / 怪物，崩铁光锥 / 遗器 / 怪物，星布谷地植物 / 生物 / 菜肴 / 家具 / 服饰 / 友邻。
 - **角色攻略**：原神、崩坏：星穹铁道、绝区零角色攻略卡片。
 - **素材图鉴**：`~gallery` / `~素材` / `~图鉴` 从内置素材包随机抽一张图，并在控制台提供 `/p/xiaoyubot.miyou/gallery` 素材图鉴页。
+- **游戏开关**：原神 / 崩坏：星穹铁道 / 绝区零 / 星布谷地 4 个独立开关，默认全部关闭。打开开关时弹窗确认并下载对应游戏素材，下载完成后自动开启；关闭开关只停用功能，不会删除已下载的素材（再打开直接启用、不重复下载）。老用户升级后，已经下载过素材的游戏会自动打开开关。
 
 ## 指令
 
@@ -24,6 +25,7 @@
 
 - **Cookie 管理**：`/p/xiaoyubot.miyou/cookies`（原 `/p/official.miyoushe/cookies`），查看绑定账号、Cookie 状态、签到 / 体力提醒开关，并可手动检测或删除。
 - 素材图鉴：`/p/xiaoyubot.miyou/gallery`，随机显示内置素材包里的素材图。
+- 游戏开关：`/p/xiaoyubot.miyou/games`，按游戏打开 / 关闭功能并下载对应素材。
 - 插件配置：插件框架会根据 `configDefaults` 自动提供设置页。
 
 ## 权限与配置
@@ -35,7 +37,7 @@
 
 ## 素材
 
-`assets/` 下按来源分为 `miyoushe/`、`calendar/`、`catalog/`、`guide/`、`gallery/`；其中 `assets/calendar`、`assets/gallery` 随 npm 包发布，其余大素材在仓库里由 `scripts/fetch-assets.mjs` 拉到本地开发目录（默认 gitignore）。按游戏划分的素材包（原神 / 崩铁 / 绝区零 / 星布谷地）下载后写入 `data/game-assets/`，运行时优先读素材包，本地开发时回退 `assets/`。
+`assets/` 下按来源分为 `miyoushe/`、`calendar/`、`catalog/`、`guide/`、`gallery/`；其中 `assets/calendar`、`assets/gallery` 随 npm 包发布，其余大素材在仓库里由 `scripts/fetch-assets.mjs` 拉到本地开发目录（默认 gitignore）。按游戏划分的素材包（原神 / 崩铁 / 绝区零 / 星布谷地）通过控制台「游戏开关」页下载后写入 `data/game-assets/`，运行时优先读素材包，本地开发时回退 `assets/`。
 
 ## 许可证
 
