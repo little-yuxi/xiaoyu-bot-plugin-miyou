@@ -1,6 +1,6 @@
 {
   "name": "xiaoyu-bot-plugin-miyou",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "米游小管家：米游社扫码绑定 / 每日签到与自动签到 / 体力查询与溢出提醒 / 角色名片、深渊、终局战绩、角色面板与抽卡记录；游戏活动、卡池与深渊日历；游戏图鉴（武器、圣遗物、料理、怪物、光锥、遗器、星布谷地六类）；角色攻略卡；4 个游戏独立开关（默认关闭，开启时下载对应素材）。",
   "type": "module",
   "license": "AGPL-3.0-only",
@@ -21,8 +21,7 @@
     "README.md",
     "NOTICE.md",
     "LICENSE-AGPL-3.0.txt",
-    "assets/calendar",
-    "assets/gallery"
+    "assets/calendar"
   ],
   "dependencies": {
     "xiaoyu-bot-plugin-sdk": "^0.1.1"

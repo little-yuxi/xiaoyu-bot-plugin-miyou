@@ -6,7 +6,7 @@
 
 原因：`lib/miyoushe/zzz-artis.mjs`、`lib/miyoushe/zzz-profile-meta.mjs` 的绝区零评分规则派生自 [ZZZ-Plugin](https://github.com/ZZZure/ZZZ-Plugin)（AGPL-3.0，`resources/map/EquipScore.json`）。`assets/miyoushe/templates/*.html` 由本项目作者编写，可单独按 Apache-2.0 使用；第三方源码、字库保留各自许可，游戏图标、立绘、底图等素材版权归米哈游及原权利人，不随 AGPL-3.0 授权。
 
-本插件包含米游社卡片、游戏日历、游戏图鉴、角色攻略与素材图鉴五块功能（由原五个官方插件合并而来）。游戏日历与角色攻略的素材说明见 `assets/calendar/` 与 `assets/guide/NOTICE.md`；图鉴素材说明见 `assets/catalog/NOTICE.md`；素材图鉴种子文件为维护者自绘 SVG，随插件按 AGPL-3.0-only 发布。
+本插件包含米游社卡片、游戏日历、游戏图鉴与角色攻略四块功能（由原四个官方插件合并而来）。游戏日历与角色攻略的素材说明见 `assets/calendar/` 与 `assets/guide/NOTICE.md`；图鉴素材说明见 `assets/catalog/NOTICE.md`。
 
 ## 米游社卡片素材
 

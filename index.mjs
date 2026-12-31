@@ -4,10 +4,9 @@ import miyoushe from './lib/miyoushe.mjs'
 import calendar from './lib/calendar.mjs'
 import catalog from './lib/catalog.mjs'
 import guide from './lib/guide.mjs'
-import gallery from './lib/gallery.mjs'
 import { setupGameSwitches, createGatedContext } from './lib/games.mjs'
 
-const MEMBERS = [miyoushe, calendar, catalog, guide, gallery]
+const MEMBERS = [miyoushe, calendar, catalog, guide]
 let stopFns = []
 
 export default {
