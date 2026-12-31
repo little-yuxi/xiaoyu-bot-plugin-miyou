@@ -21,9 +21,12 @@
 
 ## 控制台页面
 
-- **Cookie 管理**：`/p/xiaoyubot.miyou/cookies`（原 `/p/official.miyoushe/cookies`），查看绑定账号、Cookie 状态、签到 / 体力提醒开关，并可手动检测或删除。
-- 游戏开关：`/p/xiaoyubot.miyou/games`，按游戏打开 / 关闭功能并下载对应素材。
-- 插件配置：插件框架会根据 `configDefaults` 自动提供设置页。
+在控制台「插件」页点米游小管家卡片上的「设置」，进入 `/p/xiaoyubot.miyou/settings`；页面里有两个标签：
+
+- **游戏开关**：原神 / 崩铁 / 绝区零 / 星布谷地四个独立开关，按游戏打开 / 关闭功能并下载对应素材。
+- **Cookie 管理**：查看绑定账号、Cookie 状态、签到 / 体力提醒开关，并可手动检测或删除。
+
+旧地址 `/p/xiaoyubot.miyou/cookies` 与 `/p/xiaoyubot.miyou/games` 已合并，不再提供。
 
 ## 权限与配置
 

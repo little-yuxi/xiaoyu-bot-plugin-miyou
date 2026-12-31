@@ -5,6 +5,7 @@ import calendar from './lib/calendar.mjs'
 import catalog from './lib/catalog.mjs'
 import guide from './lib/guide.mjs'
 import { setupGameSwitches, createGatedContext } from './lib/games.mjs'
+import { settingsPageHtml } from './lib/settings-page.mjs'
 
 const MEMBERS = [miyoushe, calendar, catalog, guide]
 let stopFns = []
@@ -17,6 +18,13 @@ export default {
     for (const member of MEMBERS) {
       const stop = await member.setup(memberCtx)
       if (typeof stop === 'function') stops.push(stop)
+    }
+    if (ctx.web && typeof ctx.web.page === 'function') {
+      try {
+        ctx.web.page({ slug: 'settings', title: '米游小管家设置', nav: 'more', html: settingsPageHtml() })
+      } catch (err) {
+        ctx.logger?.warn?.('设置页面注册失败：' + (err?.message || err))
+      }
     }
     stopFns = stops
   },

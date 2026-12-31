@@ -79,7 +79,12 @@ test('米游小管家 4 个游戏开关默认关闭，相关指令给出开启�
     for (const listener of h.messages) await listener({ text: '原神名片123456789', userId: '1', groupId: 'g1' });
     assert.ok(h.state.replies.some((t) => /「原神」还没开启/.test(t)));
 
-    assert.ok(h.pages.some((p) => p.slug === 'games'));
+    assert.equal(h.pages.length, 1);
+    assert.equal(h.pages[0].slug, 'settings');
+    assert.equal(h.pages[0].title, '米游小管家设置');
+    assert.match(h.pages[0].html, /data-tab="games"/);
+    assert.match(h.pages[0].html, /data-tab="cookies"/);
+    assert.match(h.pages[0].html, /Cookie 管理/);
     assert.ok(h.route('POST', '/games/:game/enable'));
     assert.ok(h.route('POST', '/games/:game/disable'));
   } finally {
